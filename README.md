@@ -20,14 +20,3 @@
 | 13  | 2025-02-xx | 27         | 배열                                        | x요일   | 6:00 PM |   [zziglet](https://github.com/zziglet) |
 | 14  | 2025-02-xx | 28, 29     | Number, Math                                  | x요일   | 6:00 PM | [songeunseo](https://github.com/songeunseo) |
 | 15  | 2025-03-xx | 30, 31     | Date와 Date.js, RegExp                                     | 금요일   | 5:00 PM |  [whddltjdwhd](https://github.com/whddltjdwhd)  |
-| 16  | 2025-03-xx | 32, 33     | String, Symbol                          | 금요일   | 5:00 PM |                                               |
-| 17  | 2025-03-xx | 34, 35, 36 | 이터러블, 스프레드 문법, 디스트럭처링 할당                | 금요일   | 5:00 PM |                                               |
-| 18  | 2025-04-xx | 37         | Set과 Map (WeakSet과 WeakMap)                             | 금요일   | 5:00 PM |                                               |
-| 19  | 2025-04-xx | 38         | 브라우저의 렌더링 과정                            | 금요일   | 5:00 PM |                                               |
-| 20  | 2025-04-xx | 39         | DOM                                     | 금요일   | 5:00 PM |                                               |
-| 21  | 2025-04-xx | 40         | 이벤트                                     | 금요일   | 5:00 PM |                                               |
-| 22  | 2025-05-xx | 41, 42     | 타이머, 비동기 프로그래밍                          | 금요일   | 5:00 PM |                                               |
-| 23  | 2025-05-xx | 43, 44     | Ajax, REST API                          | 금요일   | 5:00 PM |                                               |
-| 24  | 2025-05-xx | 45         | 프로미스                                    | 금요일   | 5:00 PM |                                               |
-| 25  | 2025-05-xx | 46         | 제너레이터와 async/await                      | 금요일   | 5:00 PM |                                               |
-| 26  | 2025-05-xx | 47, 48, 49 | 에러 처리, 모듈, Babel과 Webpack을 이용한 개발 환경 구축 | 금요일   | 5:00 PM |                                               |
